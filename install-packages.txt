@@ -1,0 +1,28 @@
+npm init -y
+
+npm i express dotenv bcrypt jsonwebtoken mongoose
+
+npm i -D typescript tsx @types/node @types/express @types/bcrypt @types/jsonwebtoken
+
+npx tsc --init
+
+add .gitignore file content with
+
+    # Dependencies
+    node_modules/
+
+    # Ignored Directories
+    dist/
+    backup/
+
+    # Environment variables
+    .env
+    .env.local
+
+    # Logs & OS files
+    *.log
+    .DS_Store
+
+git init
+git branch -M main
+git add .
